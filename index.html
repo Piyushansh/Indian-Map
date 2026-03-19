@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>India State Click Map</title>
+
+<style>
+    body {
+        text-align: center;
+        font-family: Arial;
+        background: #f4f4f4;
+    }
+
+    .map-container {
+        position: relative;
+        width: 600px;
+        height: 700px; /* IMPORTANT */
+        margin: auto;
+    }
+
+    .map-container img {
+        position: absolute;
+        width: 600px;
+        height: 700px; /* FIXED SIZE */
+        top: 0;
+        left: 0;
+    }
+
+    .map-container svg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 600px;
+        height: 700px;
+    }
+
+    circle {
+        fill: red;
+        cursor: pointer;
+    }
+
+    circle:hover {
+        fill: yellow;
+        transform: scale(1.4);
+    }
+
+    .grid line {
+        stroke: #999;
+        stroke-width: 0.5;
+    }
+
+    .labels text {
+        font-size: 12px;
+        fill: black;
+    }
+</style>
+</head>
+
+<body>
+
+    <h1>Piyush Kumar</h1>
+
+<h2>India State Clickable Map</h2>
+<p>Click on red dots</p>
+
+<div class="map-container">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/74/India-map-en.svg">
+
+<svg viewBox="0 0 600 700">
+
+    <!-- GRID -->
+    <g class="grid">
+        <line x1="100" y1="0" x2="100" y2="700"/>
+        <line x1="200" y1="0" x2="200" y2="700"/>
+        <line x1="300" y1="0" x2="300" y2="700"/>
+        <line x1="400" y1="0" x2="400" y2="700"/>
+        <line x1="500" y1="0" x2="500" y2="700"/>
+
+        <line x1="0" y1="100" x2="600" y2="100"/>
+        <line x1="0" y1="200" x2="600" y2="200"/>
+        <line x1="0" y1="300" x2="600" y2="300"/>
+        <line x1="0" y1="400" x2="600" y2="400"/>
+        <line x1="0" y1="500" x2="600" y2="500"/>
+        <line x1="0" y1="600" x2="600" y2="600"/>
+    </g>
+
+    <!-- LABELS -->
+    <g class="labels">
+        <text x="100" y="15">100</text>
+        <text x="200" y="15">200</text>
+        <text x="300" y="15">300</text>
+        <text x="400" y="15">400</text>
+        <text x="500" y="15">500</text>
+
+        <text x="5" y="100">100</text>
+        <text x="5" y="200">200</text>
+        <text x="5" y="300">300</text>
+        <text x="5" y="400">400</text>
+        <text x="5" y="500">500</text>
+        <text x="5" y="600">600</text>
+    </g>
+
+    <!-- YOUR SAME POINTS (UNCHANGED) -->
+
+    <a href="https://en.wikipedia.org/wiki/Jammu_and_Kashmir" target="_blank">
+        <circle cx="200" cy="90" r="5"/>
+    </a>
+
+    <a href="https://en.wikipedia.org/wiki/Himachal_Pradesh" target="_blank">
+        <circle cx="200" cy="140" r="5"/>
+    </a>
+
+    <a href="https://en.wikipedia.org/wiki/Punjab,_India" target="_blank">
+        <circle cx="170" cy="170" r="5"/>
+    </a>
+
+    <a href="https://en.wikipedia.org/wiki/Haryana" target="_blank">
+        <circle cx="180" cy="200" r="5"/>
+    </a>
+
+    <a href="https://en.wikipedia.org/wiki/Uttarakhand" target="_blank">
+        <circle cx="250" cy="180" r="5"/>
+    </a>
+
+    <a href="https://en.wikipedia.org/wiki/Rajasthan" target="_blank">
+        <circle cx="150" cy="260" r="5"/>
+    </a>
+
+    <a href="https://en.wikipedia.org/wiki/Uttar_Pradesh" target="_blank">
+        <circle cx="300" cy="260" r="5"/>
+    </a>
+
+    <a href="https://en.wikipedia.org/wiki/Madhya_Pradesh" target="_blank">
+        <circle cx="250" cy="350" r="5"/>
+    </a>
+
+    <a href="https://en.wikipedia.org/wiki/Gujarat" target="_blank">
+        <circle cx="120" cy="360" r="5"/>
+    </a>
+
+    <a href="https://en.wikipedia.org/wiki/Bihar" target="_blank">
+        <circle cx="370" cy="290" r="5"/>
+    </a>
+
+    <a href="https://en.wikipedia.org/wiki/West_Bengal" target="_blank">
+        <circle cx="400" cy="330" r="5"/>
+    </a>
+
+    <a href="https://en.wikipedia.org/wiki/Odisha" target="_blank">
+        <circle cx="350" cy="410" r="5"/>
+    </a>
+
+    <a href="https://en.wikipedia.org/wiki/Assam" target="_blank">
+        <circle cx="500" cy="250" r="5"/>
+    </a>
+
+    <a href="https://en.wikipedia.org/wiki/Maharashtra" target="_blank">
+        <circle cx="170" cy="400" r="5"/>
+    </a>
+
+    <a href="https://en.wikipedia.org/wiki/Telangana" target="_blank">
+        <circle cx="240" cy="460" r="5"/>
+    </a>
+
+    <a href="https://en.wikipedia.org/wiki/Andhra_Pradesh" target="_blank">
+        <circle cx="250" cy="500" r="5"/>
+    </a>
+
+    <a href="https://en.wikipedia.org/wiki/Karnataka" target="_blank">
+        <circle cx="170" cy="560" r="5"/>
+    </a>
+
+    <a href="https://en.wikipedia.org/wiki/Kerala" target="_blank">
+        <circle cx="180" cy="620" r="5"/>
+    </a>
+
+    <a href="https://en.wikipedia.org/wiki/Tamil_Nadu" target="_blank">
+        <circle cx="220" cy="620" r="5"/>
+    </a>
+
+</svg>
+
+</div>
+
+</body>
+</html>
